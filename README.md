@@ -65,7 +65,8 @@ O projeto conta com uma documentação detalhada das etapas de transformação:
 2. **Tratamento da Tabela Fato:** ![Fato Vendas P1](./02_fato_vendas_p1.png)  
    ![Fato Vendas P2](./03_fato_vendas_p2.png)
 
-3. **Configuração das Dimensões:** - [Dimensão Produtos](./04_dim_produtos.png)
+3. **Configuração das Dimensões:**
+   - [Dimensão Produtos](./04_dim_produtos.png)
    - [Dimensão Descontos](./05_dim_descontos.png)
    - [Dimensão Detalhes](./06_dim_detalhes.png)
    - [Tabela Calendário (DAX)](./07_dim_calendario.png)
